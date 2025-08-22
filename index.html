@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="baiTap">
+      <div class="arrAll">
+        <h1>Nhập các số nguyên để lưu trữ trong mảng</h1>
+        <input
+          type="number"
+          id="arrInput"
+          placeholder="Nhập số nguyên"
+          onkeyup="if (event.key === 'Enter') addToArray()"
+        />
+        <button onclick="addToArray()">Thêm</button>
+        <h3 class="arrMain">Mảng đã nhập: [...]</h3>
+      </div>
+
+      <!-- menu chọn chức năng -->
+      <h2>Chọn chức năng</h2>
+      <ul>
+        <li onclick="showFunc(1); tongDuong()">Tổng các số dương</li>
+        <li onclick="showFunc(2); demSoDuong()">Đếm số dương</li>
+        <li onclick="showFunc(3); timSoNhoNhat()">Tìm số nhỏ nhất</li>
+        <li onclick="showFunc(4); timSoDuongNhoNhat()">Tìm số dương nhỏ nhất</li>
+        <li onclick="showFunc(5); timSoChanCuoi()">Tìm số chẵn cuối</li>
+        <li onclick="showFunc(6)">Đổi chỗ 2 giá trị</li>
+        <li onclick="showFunc(7); sapXepTangDan()">Sắp xếp tăng dần</li>
+        <li onclick="showFunc(8); timSoNguyenTo()">Tìm số nguyên tố đầu tiên</li>
+        <li onclick="showFunc(9)">Mảng số thực & đếm số nguyên</li>
+        <li onclick="showFunc(10); soSanhSoDuongVaAm()">So sánh số dương & âm</li>
+      </ul>
+
+      <!-- 1 -->
+      <div id="func1" class="baiTap" style="display: none">
+        <h3>Tính tổng các số dương trong mảng</h3>
+        <button onclick="tongDuong()">Tính</button>
+        <h3 class="result1"></h3>
+      </div>
+      <!-- 2 -->
+      <div id="func2" class="baiTap" style="display: none">
+        <h3>Đếm có bao nhiêu số dương trong mảng</h3>
+        <button onclick="demSoDuong()">Tính</button>
+        <h3 class="result2"></h3>
+      </div>
+      <!-- 3 -->
+      <div id="func3" class="baiTap" style="display: none">
+        <h3>Tìm số nhỏ nhất trong mảng</h3>
+        <button onclick="timSoNhoNhat()">Tìm</button>
+        <h3 class="result3"></h3>
+      </div>
+      <!-- 4 -->
+      <div id="func4" class="baiTap" style="display: none">
+        <h3>Tìm số dương nhỏ nhất trong mảng</h3>
+        <button onclick="timSoDuongNhoNhat()">Tìm</button>
+        <h3 class="result4"></h3>
+      </div>
+      <!-- 5 -->
+      <div id="func5" class="baiTap" style="display: none">
+        <h3>Tìm số chẵn cuối cùng trong mảng</h3>
+        <button onclick="timSoChanCuoi()">Tìm</button>
+        <h3 class="result5"></h3>
+      </div>
+      <!-- 6 -->
+      <div id="func6" class="baiTap" style="display: none">
+        <h3>Đổi chỗ 2 giá trị trong mảng theo vị trí</h3>
+        <input
+          type="number"
+          id="index1"
+          placeholder="Vị trí 1"
+          onkeyup="if (event.key === 'Enter') doiCho()"
+        />
+        <button onclick="doiCho()">◄ Đổi chỗ ►</button>
+        <input
+          type="number"
+          id="index2"
+          placeholder="Vị trí 2"
+          onkeyup="if (event.key === 'Enter') doiCho()"
+        />
+        <h3 class="result6"></h3>
+      </div>
+      <!-- 7 -->
+      <div id="func7" class="baiTap" style="display: none">
+        <h3>Sắp xếp mảng theo thứ tự tăng dần</h3>
+        <button onclick="sapXepTangDan()">Sắp xếp</button>
+        <h3 class="result7"></h3>
+      </div>
+      <!-- 8 -->
+      <div id="func8" class="baiTap" style="display: none">
+        <h3>Tìm số nguyên tố đầu tiên trong mảng</h3>
+        <button onclick="timSoNguyenTo()">Tìm</button>
+        <h3 class="result8"></h3>
+      </div>
+      <!-- 9 -->
+      <div id="func9" class="baiTap" style="display: none">
+        <div class="arrAll">
+          <h3>Nhập các số thực để lưu trữ trong mảng</h3>
+          <input
+            type="number"
+            id="arrInput_Float"
+            placeholder="Nhập số thực"
+            onkeyup="if (event.key === 'Enter') addToArray_Float()"
+          />
+          <button onclick="addToArray_Float()">Thêm</button>
+          <h3 class="arrFloat">Mảng đã nhập: [...]</h3>
+        </div>
+        <h3 class="result9"></h3>
+      </div>
+      <!-- 10 -->
+      <div id="func10" class="baiTap" style="display: none">
+        <h3>So sánh số lượng số dương và số lượng số âm</h3>
+        <button onclick="soSanhSoDuongVaAm()">So sánh</button>
+        <h3 class="result10"></h3>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
